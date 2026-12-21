@@ -1,1 +1,2 @@
 # odin-recipes
+This project is a recipebook I created featuring 3 of my favorite online recipes. I have learned how to use the git add, commit, and push functions. Alongside that, using HTML I have learned how to link files from different directories and display the recipes with a clear textual hirearchy, listing out ingredients and steps. I started on 12.20.26 and finished on 12.21.26. 
